@@ -49,8 +49,22 @@ export function filterEven(arr){
  * @returns {number[]} Array of odd numbers
  */
 
+export function filterOdd(arr){
+    if (!Array.isArray(arr)){
+        throw new Error('Input must be an array');
+    }
+    return arr.filter(num % 2 !== 0);
+}
+
 /**
  * Remove duplicate values
  * @param {Array} arr - Array with possible duplicates
  * @returns {Array} Array with unique values
  */
+
+export function removeDuplicates(arr){
+    if (!Array.isArray(arr)){
+        throw new Error('Input must be an array');
+    }
+    return [...new Set(arr)];
+}
